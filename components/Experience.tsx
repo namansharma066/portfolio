@@ -4,28 +4,34 @@ import { motion } from "framer-motion";
 
 const experiences = [
     {
-        company: "Logic Loop",
-        role: "Full Stack Developer",
-        period: "Sep 2024 – Present",
-        description: "Built proprietary low-code platforms and e-commerce solutions. Extended Solid platform with automation modules for Bond Cancellation.",
+        company: "Tesla INC.",
+        role: "Manufacturing Engineer",
+        period: "Mar 2024 - Present",
+        description: "Supported ramp-up of $26M V4 charging Cabinet automated production line. Ownership of factory build readiness. Led improvement of V4 Charging cable’s Ultrasonic Welders resulting in >95% First Pass Yield.",
     },
     {
-        company: "Neosoft",
-        role: "Full Stack Developer",
-        period: "June 2024 – Aug 2024",
-        description: "Developed Resume Builder using micro-frontend architecture. Integrated independent React micro-apps with Node.js backend.",
+        company: "SINBON ELECTRONICS CO. LTD.",
+        role: "Manufacturing Engineer",
+        period: "Apr 2023 - Feb 2024",
+        description: "Led EVT to PVT builds for EV Supercharger assemblies. Increased production capacity by 143% by integrating PLC logic, and deployed Keyence AOI systems for validation.",
     },
     {
-        company: "Monocept (Max Life Insurance)",
-        role: "Senior Full Stack Developer",
-        period: "Oct 2021 – May 2024",
-        description: "Led development of Mpro insurance platform. Migrated modules to microservices and delivered critical operational features.",
+        company: "Slesha Inc.",
+        role: "Manufacturing Process Engineer",
+        period: "Sep 2022 - Mar 2023",
+        description: "Analyzed yield, downtime, and defect data to drive root-cause investigations. Applied SPC, Cp/Cpk analysis, and developed OEE dashboards.",
     },
     {
-        company: "Ikshan",
-        role: "Full Stack Developer",
-        period: "Sep 2020 – Aug 2021",
-        description: "Built multiple client applications from scratch including Jibra and Green Aggregation. Designed UI and integrated full-stack authentication.",
+        company: "MSME, Tech. Development Center",
+        role: "Manufacturing Engineer",
+        period: "Jun 2019 - Jul 2020",
+        description: "Supported product lifecycle through APQP/FMEA/ISO controls with basic hardware validation and ANSYS studies.",
+    },
+    {
+        company: "Maruti Suzuki India Ltd.",
+        role: "Manufacturing Engineer",
+        period: "Jun 2018 - Apr 2019",
+        description: "Supported PPAP, ECO documentation, and Kaizen/5S improvements to stabilize automotive manufacturing lines.",
     },
 ];
 
