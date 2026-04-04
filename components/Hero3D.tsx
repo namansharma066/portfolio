@@ -34,13 +34,20 @@ export default function Hero3D() {
                         <span>•</span>
                         <span>Automation</span>
                     </div>
-                    <div className="mt-12 pointer-events-auto">
+                    <div className="mt-12 pointer-events-auto flex justify-center gap-4 flex-wrap">
                         <a 
                             href="/resume.pdf"
                             download="Naman_Sharma_Resume.pdf"
                             className="inline-block px-8 py-3 rounded-full border border-white/20 bg-white/5 text-white font-medium hover:bg-white/10 hover:border-white/40 transition backdrop-blur-md shadow-[0_0_15px_rgba(255,255,255,0.05)]"
                         >
                             Download Resume
+                        </a>
+                        <a 
+                            href="/portfolio.pdf"
+                            download="Naman_Sharma_Portfolio.pdf"
+                            className="inline-block px-8 py-3 rounded-full border border-white/20 bg-white/5 text-white font-medium hover:bg-white/10 hover:border-white/40 transition backdrop-blur-md shadow-[0_0_15px_rgba(255,255,255,0.05)]"
+                        >
+                            Download Portfolio
                         </a>
                     </div>
                 </motion.div>
